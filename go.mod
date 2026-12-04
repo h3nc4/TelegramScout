@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/gotd/log/logzap v0.1.1
-	github.com/gotd/td v0.167.2
+	github.com/gotd/td v0.167.3
 	go.uber.org/zap v1.28.0
 	gopkg.in/yaml.v3 v3.0.1
 )
