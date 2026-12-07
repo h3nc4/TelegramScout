@@ -19,7 +19,7 @@
 
 ################################################################################
 # Build stage
-ARG DEV_IMAGE="ghcr.io/h3nc4/telegram-scout-dev:27@sha256:6b32f81a627b51cf7279e9902fb8bc79df1562063e4adfaa25ae7d27131b699f"
+ARG DEV_IMAGE="ghcr.io/h3nc4/telegram-scout-dev:29@sha256:2116d51332f725d653d932945a2b8951e67c3d47f75522d9cf23df33e6a7d6ee"
 
 FROM ${DEV_IMAGE} AS builder
 
