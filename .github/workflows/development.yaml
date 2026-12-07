@@ -104,9 +104,9 @@ jobs:
           name: code-coverage
       - name: Name the image the scan comes from
         run: |
-          image="$(sed -n 's|^FROM \(h3nc4/dev-base:[^ ]*\) AS main|\1|p' docker/dev.Dockerfile)"
+          image="$(sed -n 's|^FROM \(ghcr\.io/h3nc4/dev-base:[^ ]*\) AS main|\1|p' docker/dev.Dockerfile)"
           case "${image}" in
-            h3nc4/dev-base:*@sha256:*) ;;
+            ghcr.io/h3nc4/dev-base:*@sha256:*) ;;
             *) echo "::error::docker/dev.Dockerfile names no pinned dev-base to take the scan from"; exit 1 ;;
           esac
           echo "SCAN_IMAGE=${image}" >>"${GITHUB_ENV}"
@@ -128,7 +128,7 @@ jobs:
       - name: Prepare metadata
         id: meta
         run: |
-          image="${{ vars.DOCKERHUB_USERNAME }}/telegram-scout"
+          image="docker.io/${{ vars.DOCKERHUB_USERNAME }}/telegram-scout"
           tags="${image}:latest"
           {
             echo "PUSH=${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}"
