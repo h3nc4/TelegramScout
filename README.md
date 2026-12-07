@@ -16,7 +16,7 @@ docker run -d \
   -e TELEGRAM_SESSION='{"version":1,"data":...}' \
   -e TELEGRAM_BOT_TOKEN='YOUR_BOT_TOKEN' \
   -e TELEGRAM_CHAT_ID='YOUR_CHAT_ID' \
-  h3nc4/telegram-scout
+  docker.io/h3nc4/telegram-scout
 ```
 
 That command needs a `config.yaml` naming the chats and keywords to watch, plus a
@@ -66,7 +66,7 @@ docker run \
   -e TELEGRAM_CHAT_ID='YOUR_CHAT_ID' \
   -u "$(id -u):$(id -g)" \
   -v "${PWD}:/target" -w /target \
-  --rm -it h3nc4/telegram-scout
+  --rm -it docker.io/h3nc4/telegram-scout
 ```
 
 Follow the prompts and enter the code Telegram sends you. On success `session.json` holds your
