@@ -37,7 +37,7 @@ ARG APT_MIRROR="http://debian.lan.h3nc4.com"
 
 ################################################################################
 # Go stage
-FROM docker.io/library/debian:13-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0 AS go-stage
+FROM docker.io/library/debian:13-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS go-stage
 
 ARG APT_MIRROR
 RUN host="${APT_MIRROR#http://}"; \
