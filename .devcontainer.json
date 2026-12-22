@@ -1,6 +1,6 @@
 {
   "name": "telegram-scout",
-  "image": "ghcr.io/h3nc4/telegram-scout-dev:33",
+  "image": "ghcr.io/h3nc4/telegram-scout-dev:34",
   "initializeCommand": "${localWorkspaceFolder}/scripts/devcontainer-init.sh",
   "runArgs": [
     "--name=telegram-scout-devcontainer",
